@@ -1,0 +1,12 @@
+sources:
+  - name: source_dbt
+    database: workspace
+    schema: source_dbt  
+    tables:
+      - name: dim_customer
+      - name: dim_date
+      - name: dim_product
+      - name: dim_store
+      - name: fact_returns
+      - name: fact_sales
+
