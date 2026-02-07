@@ -1,0 +1,19 @@
+dbt_learning:
+  outputs:
+    dev:
+      catalog: workspace
+      host: dbc-24297723-0dbf.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/56b3b3069077e6f4
+      schema: default
+      threads: 1
+      token: 
+      type: databricks
+    prod:
+      catalog: dbt_tutorial_prod
+      host: dbc-24297723-0dbf.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/56b3b3069077e6f4
+      schema: default
+      threads: 1
+      token: 
+      type: databricks
+  target: dev
