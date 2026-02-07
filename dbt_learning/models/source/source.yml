@@ -1,6 +1,6 @@
 sources:
   - name: source_dbt
-    database: workspace
+    database: '{{target.catalog}}'
     schema: source_dbt  
     tables:
       - name: dim_customer
