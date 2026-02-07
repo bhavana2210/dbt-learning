@@ -1,0 +1,11 @@
+snapshots:
+  - name: gold_items
+    relation: ref('source_gold_items') # source('my_source', 'my_table') or ref('my_model')
+    config:
+      database: workspace
+      schema: gold
+      strategy: timestamp
+      unique_key: id
+      updated_at: updatedate
+      dbt_valid_to_current: "to_date('9999-12-31')"
+      
